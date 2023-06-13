@@ -2,9 +2,9 @@
 
 * [LocustSyncChronos簡介](intro)
 
-## 报表简介
+## 啟動方式
 
-* [报表简介](git-clone方案啟動)
+* [啟動方式](git-clone方案啟動)
 
 
 ## ----
