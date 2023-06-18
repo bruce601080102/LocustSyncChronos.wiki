@@ -1,6 +1,6 @@
 ## LocustSyncChronos介紹
 
-* [LocustSyncChronos簡介](intro)
+* [LocustSyncChronos簡介](Home)
 
 ## 啟動方式
 
