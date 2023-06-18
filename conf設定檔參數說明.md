@@ -14,4 +14,8 @@ container_name = test(容器名稱-暫不使用可以忽略)
 [Driver]
 is_open_headless = yes (是否打開無頭模式 yes/no)
 time_wait = 10 (更換容器配置後需幾秒後啟動壓測)
+
+[Others]
+master_ip = localhost (master的ip)
+list_worker_ip = 127.0.0.1,localhost (worker的ip,多個worker請使用,)
 ```````
