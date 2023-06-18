@@ -1,0 +1,19 @@
+* `單點master與worker`
+    ```sh
+    cd locust_scheduler
+    vim buidMaster.sh
+    python main.py -m shell
+    ```
+* `多點master與worker`
+    ```sh
+    cd locust_scheduler
+    ```
+    - 先啟動worker
+        ```sh
+        python main.py -m worker -i 127.0.0.1 -p 5558
+        ```
+    - 再啟動master
+        ```sh
+        python main.py -m master -f flask_test.py
+        ```
+    > 注意:一定要先啟動worker
