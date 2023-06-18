@@ -1,10 +1,11 @@
-## 專案啟動
+## 專案初始化
 ```sh
 git clone https://github.com/bruce601080102/LocustSyncChronos.git
 cd LocustSyncChronos
 mkdir output
 ```
 
+## 專案啟動
 * `單點master與worker`
     ```sh
     vim buidMaster.sh
