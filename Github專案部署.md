@@ -9,12 +9,12 @@
     cd locust_scheduler
     ```
     - 先啟動worker
-        ```sh
+        ```bash
         python main.py -m worker -i [master ip] -p [master post]
         python main.py -m worker -i 127.0.0.1 -p 5558
         ```
     - 再啟動master
-        ```sh
+        ```bash
         python main.py -m master -f [locust腳本.py]
         python main.py -m master -f flask_test.py
         ```
