@@ -4,7 +4,7 @@ number_users = 100  (使用者數量)
 rate = 100 (上升數量)
 local_host = http://localhost:8089  (本地IP 最後不要有'/',多點port:8090)
 target_host = http://192.168.10.111 (壓測IP 最後不要有'/')
-time_sec = 5 (壓測時間(秒數))
+time_sec = 5 (壓測時間(秒數)
 
 [OutputFile]
 title = test2 (壓測主題)
