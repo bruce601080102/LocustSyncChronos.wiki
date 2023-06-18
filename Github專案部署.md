@@ -38,3 +38,6 @@ bash bin/run_gui.sh
 
     > locust web網址: http://localhost:8090/
 
+    > 壓測數值參考: http://localhost:8090/stats/report
+
+    > 程式執行完，在output資料夾中將產生*.csv檔案
