@@ -10,10 +10,12 @@
     ```
     - 先啟動worker
         ```sh
+        python main.py -m worker -i [master ip] -p [master post]
         python main.py -m worker -i 127.0.0.1 -p 5558
         ```
     - 再啟動master
         ```sh
+        python main.py -m master -f [locust腳本.py]
         python main.py -m master -f flask_test.py
         ```
     > 注意:一定要先啟動worker
