@@ -1,6 +1,12 @@
+## 專案啟動
+```sh
+git clone https://github.com/bruce601080102/LocustSyncChronos.git
+cd LocustSyncChronos
+mkdir output
+```
+
 * `單點master與worker`
     ```sh
-    cd locust_scheduler
     vim buidMaster.sh
     python main.py -m shell
     ```
