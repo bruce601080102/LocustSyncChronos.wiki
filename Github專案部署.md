@@ -4,14 +4,23 @@ git clone https://github.com/bruce601080102/LocustSyncChronos.git
 cd LocustSyncChronos
 mkdir output
 ```
+## 網頁互動專案啟動
+如果需要透過介面上控制壓測系統,可以使用以下方式來啟動:
+```sh
+bash bin/run_gui.sh
+```
+前往瀏覽器，在地址欄中輸入 http://localhost:8502 進入網頁互動介面
 
-## 專案啟動
+## locust專案啟動
+如果只需要使用指令的方式進行壓測，可以使用以下方式
 * `單點master與worker`
     ```sh
     vim buidMaster.sh
     python main.py -m shell
     ```
-* `多點master與worker`
+   
+   
+* `多點Master與Worker，首先切換至 locust_scheduler 資料夾：`
     ```sh
     cd locust_scheduler
     ```
@@ -26,3 +35,6 @@ mkdir output
         python main.py -m master -f flask_test.py
         ```
     > 注意:一定要先啟動worker
+
+    > locust web網址: http://localhost:8090/
+
